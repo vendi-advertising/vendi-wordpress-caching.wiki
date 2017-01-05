@@ -202,6 +202,6 @@ That concludes this introduction to Falcon Cache. If you would like us to add ad
 == Troubleshooting ==
 
 If you turn our caching on and see results like the image below, turn off whatever other caching you have on.  <br>
-[[File:Falcon_caching_error.jpg]]
+
 <br>
 It might be that your theme has caching bundled with it, or that your hosting provider is doing it for you.  We never recommend using more than one caching program at a time because of the weird things, like this, that can happen.
