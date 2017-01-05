@@ -60,9 +60,11 @@ To decide whether you should enable caching of SSL pages, ask yourself this ques
 
 When you enable this option we insert an HTML comment in the page footer of your HTML source for each page that Wordfence caches. The comment looks like the following:
 
-<pre><!-- Cached by Wordfence Falcon Engine. Time created on server: 2014-11-10 20:53:24 UTC. 
+<pre>
+<!-- Cached by Wordfence Falcon Engine. Time created on server: 2014-11-10 20:53:24 UTC. 
 Is HTTPS page: no. Page size: 12810 bytes. Host: example.com. 
-Request URI: /2014/10/17/testing-one/  Encoding: GZEncode --></pre>
+Request URI: /2014/10/17/testing-one/  Encoding: GZEncode -->
+</pre>
 
 We have split the comment above into multiple lines for readability but the comment above will appear as a single line at the bottom of your site HTML source. 
 
